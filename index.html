@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TVINK Travel — авторские нишевые путешествия по России</title>
+    <meta
+      name="description"
+      content="TVINK Travel — составление и организация нишевых туров по России: пешие походы, восхождения, сплавы и экспедиции в самые красивые уголки страны."
+    />
+    <link rel="icon" href="assets/logo.svg" type="image/svg+xml" />
+    <link
+      rel="preconnect"
+      href="https://fonts.googleapis.com"
+    />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <!-- ШАПКА -->
+    <header class="header" id="header">
+      <div class="container header__inner">
+        <a href="#top" class="logo">
+          <img src="assets/logo.svg" alt="Логотип TVINK Travel" />
+          <span>TVINK<b>.</b>Travel</span>
+        </a>
+        <button
+          class="burger"
+          id="burger"
+          aria-label="Открыть меню"
+          aria-expanded="false"
+        >
+          <span></span><span></span><span></span>
+        </button>
+        <nav class="nav" id="nav">
+          <a href="#about">О нас</a>
+          <a href="#tours">Туры</a>
+          <a href="#destinations">Направления</a>
+          <a href="equipment.html">Экипировка</a>
+          <a href="#contacts">Контакты</a>
+          <a href="#contacts" class="btn btn--ghost">Оставить заявку</a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero" id="top">
+      <div class="container">
+        <div class="hero__content">
+          <h1>Авторские путешествия по диким уголкам России</h1>
+          <p>
+            Составляем и организуем нишевые туры под характер группы: пешие
+            походы в горах Сочи, восхождения на Кавказе, сплавы по Карелии и
+            экспедиции на Камчатку. Маленькие группы, проверенные маршруты,
+            забота о деталях.
+          </p>
+          <div class="hero__actions">
+            <a href="#tours" class="btn btn--primary">Смотреть путешествия</a>
+            <a href="#contacts" class="btn btn--ghost">Собрать свой тур</a>
+          </div>
+          <div class="hero__stats">
+            <div><b>120+</b><span>проведённых экспедиций</span></div>
+            <div><b>14</b><span>регионов России</span></div>
+            <div><b>8&nbsp;лет</b><span>в авторском туризме</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- О НАС / ПРЕИМУЩЕСТВА -->
+    <section class="section section--tint" id="about">
+      <div class="container">
+        <div class="section__head">
+          <span class="eyebrow">О компании</span>
+          <h2>Путешествия, собранные вручную</h2>
+        </div>
+        <p class="about-lead">
+          TVINK Travel — небольшая команда гидов и организаторов, влюблённых в
+          природу России. Мы не продаём шаблонные пакеты: каждый маршрут
+          собирается под цель и уровень группы — от лёгкой прогулки по
+          альпийским лугам до серьёзной горной экспедиции.
+        </p>
+        <div class="features">
+          <div class="feature">
+            <div class="feature__icon">🥾</div>
+            <h3>Малые группы</h3>
+            <p>
+              До 10 человек, чтобы гид уделял внимание каждому, а маршрут
+              оставался гибким.
+            </p>
+          </div>
+          <div class="feature">
+            <div class="feature__icon">🧭</div>
+            <h3>Опытные гиды</h3>
+            <p>
+              Сертифицированные проводники, знающие регион, погоду и безопасные
+              тропы.
+            </p>
+          </div>
+          <div class="feature">
+            <div class="feature__icon">🗺️</div>
+            <h3>Авторские маршруты</h3>
+            <p>
+              Нишевые направления и точки, которых нет в массовых турах.
+            </p>
+          </div>
+          <div class="feature">
+            <div class="feature__icon">🎒</div>
+            <h3>Всё включено</h3>
+            <p>
+              Логистика, питание, снаряжение и страховка — вы просто
+              наслаждаетесь дорогой.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- РЕАЛИЗОВАННЫЕ ПУТЕШЕСТВИЯ -->
+    <section class="section" id="tours">
+      <div class="container">
+        <div class="section__head">
+          <span class="eyebrow">Уже реализовано</span>
+          <h2>Наши путешествия</h2>
+          <p>
+            Реальные маршруты, которые мы провели за последние сезоны. Любой из
+            них можно повторить или взять за основу собственного тура.
+          </p>
+        </div>
+        <div class="cards">
+          <!-- 1 -->
+          <article class="card">
+            <div class="card__media">
+              <span class="card__region">Сочи · Кавказ</span>
+              <img
+                src="https://images.unsplash.com/photo-1454496522488-7a8e488e8606?auto=format&fit=crop&w=800&q=80"
+                alt="Горные тропы Красной Поляны в окрестностях Сочи"
+                loading="lazy"
+              />
+            </div>
+            <div class="card__body">
+              <h3>Пеший поход по Красной Поляне</h3>
+              <p>
+                Альпийские луга, водопады и панорамы Главного Кавказского хребта
+                в окрестностях Сочи.
+              </p>
+              <div class="card__meta">
+                <span>🗓️ 4 дня</span>
+                <span>📈 Лёгкий</span>
+              </div>
+            </div>
+          </article>
+          <!-- 2 -->
+          <article class="card">
+            <div class="card__media">
+              <span class="card__region">Кабардино-Балкария</span>
+              <img
+                src="https://images.unsplash.com/photo-1486870591958-9b9d0d1dda99?auto=format&fit=crop&w=800&q=80"
+                alt="Заснеженные склоны Эльбруса"
+                loading="lazy"
+              />
+            </div>
+            <div class="card__body">
+              <h3>Восхождение на Эльбрус</h3>
+              <p>
+                Акклиматизация и подъём на высшую точку Европы с опытными
+                горными гидами.
+              </p>
+              <div class="card__meta">
+                <span>🗓️ 9 дней</span>
+                <span>📈 Сложный</span>
+              </div>
+            </div>
+          </article>
+          <!-- 3 -->
+          <article class="card">
+            <div class="card__media">
+              <span class="card__region">Красноярский край</span>
+              <img
+                src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=800&q=80"
+                alt="Водопады и плато Путорана"
+                loading="lazy"
+              />
+            </div>
+            <div class="card__body">
+              <h3>Экспедиция на плато Путорана</h3>
+              <p>
+                Затерянный мир каньонов и водопадов за Полярным кругом — для
+                искателей дикой природы.
+              </p>
+              <div class="card__meta">
+                <span>🗓️ 11 дней</span>
+                <span>📈 Сложный</span>
+              </div>
+            </div>
+          </article>
+          <!-- 4 -->
+          <article class="card">
+            <div class="card__media">
+              <span class="card__region">Камчатка</span>
+              <img
+                src="https://images.unsplash.com/photo-1531168556467-80aace0d0144?auto=format&fit=crop&w=800&q=80"
+                alt="Действующий вулкан на Камчатке"
+                loading="lazy"
+              />
+            </div>
+            <div class="card__body">
+              <h3>Вулканы Камчатки</h3>
+              <p>
+                Восхождения на действующие вулканы, горячие источники и долины
+                гейзеров.
+              </p>
+              <div class="card__meta">
+                <span>🗓️ 12 дней</span>
+                <span>📈 Средний</span>
+              </div>
+            </div>
+          </article>
+          <!-- 5 -->
+          <article class="card">
+            <div class="card__media">
+              <span class="card__region">Иркутская область</span>
+              <img
+                src="https://images.unsplash.com/photo-1553785063-9e892a3f15b6?auto=format&fit=crop&w=800&q=80"
+                alt="Прозрачный лёд зимнего Байкала"
+                loading="lazy"
+              />
+            </div>
+            <div class="card__body">
+              <h3>Лёд Байкала</h3>
+              <p>
+                Прогулки по прозрачному льду, ледяные гроты Ольхона и закаты над
+                замёрзшим озером.
+              </p>
+              <div class="card__meta">
+                <span>🗓️ 6 дней</span>
+                <span>📈 Лёгкий</span>
+              </div>
+            </div>
+          </article>
+          <!-- 6 -->
+          <article class="card">
+            <div class="card__media">
+              <span class="card__region">Республика Алтай</span>
+              <img
+                src="https://images.unsplash.com/photo-1635538366059-aa986910183c?auto=format&fit=crop&w=800&q=80"
+                alt="Горные озёра и хребты Алтая"
+                loading="lazy"
+              />
+            </div>
+            <div class="card__body">
+              <h3>Мультинские озёра, Алтай</h3>
+              <p>
+                Треккинг к каскаду бирюзовых озёр среди кедровой тайги и
+                заснеженных вершин.
+              </p>
+              <div class="card__meta">
+                <span>🗓️ 7 дней</span>
+                <span>📈 Средний</span>
+              </div>
+            </div>
+          </article>
+          <!-- 7 -->
+          <article class="card">
+            <div class="card__media">
+              <span class="card__region">Карелия</span>
+              <img
+                src="https://images.unsplash.com/photo-1437209484568-e63b90a34f8b?auto=format&fit=crop&w=800&q=80"
+                alt="Сплав по реке в Карелии среди леса"
+                loading="lazy"
+              />
+            </div>
+            <div class="card__body">
+              <h3>Сплав по рекам Карелии</h3>
+              <p>
+                Спокойные пороги, ночёвки на островах и северная природа в
+                лучших традициях водных походов.
+              </p>
+              <div class="card__meta">
+                <span>🗓️ 5 дней</span>
+                <span>📈 Лёгкий</span>
+              </div>
+            </div>
+          </article>
+          <!-- 8 -->
+          <article class="card">
+            <div class="card__media">
+              <span class="card__region">Дагестан</span>
+              <img
+                src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=800&q=80"
+                alt="Горный каньон и аулы Дагестана"
+                loading="lazy"
+              />
+            </div>
+            <div class="card__body">
+              <h3>Сулакский каньон и аулы</h3>
+              <p>
+                Один из глубочайших каньонов мира, старинные горные сёла и
+                гостеприимство Кавказа.
+              </p>
+              <div class="card__meta">
+                <span>🗓️ 6 дней</span>
+                <span>📈 Средний</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- НАПРАВЛЕНИЯ -->
+    <section class="section section--tint" id="destinations">
+      <div class="container">
+        <div class="section__head">
+          <span class="eyebrow">География</span>
+          <h2>Куда мы возим</h2>
+          <p>
+            Организуем путешествия по всей территории России — от Кольского
+            полуострова до Камчатки.
+          </p>
+        </div>
+        <div class="destinations">
+          <div class="dest dest--wide">
+            <img
+              src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1000&q=80"
+              alt="Горы Кавказа"
+              loading="lazy"
+            />
+            <div class="dest__text">
+              <h3>Кавказ</h3>
+              <p>Эльбрус, Домбай, Красная Поляна, Дагестан</p>
+            </div>
+          </div>
+          <div class="dest">
+            <img
+              src="https://images.unsplash.com/photo-1472791108553-c9405341e398?auto=format&fit=crop&w=700&q=80"
+              alt="Горы и озёра Алтая"
+              loading="lazy"
+            />
+            <div class="dest__text">
+              <h3>Алтай</h3>
+              <p>Озёра, перевалы, кедровая тайга</p>
+            </div>
+          </div>
+          <div class="dest">
+            <img
+              src="https://images.unsplash.com/photo-1501675423372-9bfa95849e62?auto=format&fit=crop&w=700&q=80"
+              alt="Озеро Байкал"
+              loading="lazy"
+            />
+            <div class="dest__text">
+              <h3>Байкал</h3>
+              <p>Ольхон, лёд, треккинг по берегу</p>
+            </div>
+          </div>
+          <div class="dest">
+            <img
+              src="https://images.unsplash.com/photo-1604762540370-f45732569f06?auto=format&fit=crop&w=700&q=80"
+              alt="Вулканы Камчатки"
+              loading="lazy"
+            />
+            <div class="dest__text">
+              <h3>Камчатка</h3>
+              <p>Вулканы, гейзеры, океан</p>
+            </div>
+          </div>
+          <div class="dest">
+            <img
+              src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=700&q=80"
+              alt="Леса и реки Карелии"
+              loading="lazy"
+            />
+            <div class="dest__text">
+              <h3>Карелия</h3>
+              <p>Сплавы, озёра, северная природа</p>
+            </div>
+          </div>
+          <div class="dest">
+            <img
+              src="https://images.unsplash.com/photo-1483728642387-6c3bdd6c93e5?auto=format&fit=crop&w=700&q=80"
+              alt="Северное сияние над Кольским полуостровом"
+              loading="lazy"
+            />
+            <div class="dest__text">
+              <h3>Кольский полуостров</h3>
+              <p>Хибины, тундра, северное сияние</p>
+            </div>
+          </div>
+          <div class="dest dest--wide">
+            <img
+              src="https://images.unsplash.com/photo-1632162764331-dfcefeb53f1b?auto=format&fit=crop&w=1000&q=80"
+              alt="Уральские горы"
+              loading="lazy"
+            />
+            <div class="dest__text">
+              <h3>Урал</h3>
+              <p>Хребты, пещеры, реки Северного и Южного Урала</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- КОНТАКТЫ -->
+    <section class="section" id="contacts">
+      <div class="container">
+        <div class="section__head">
+          <span class="eyebrow">Контакты</span>
+          <h2>Соберём ваше путешествие</h2>
+          <p>
+            Расскажите, куда хотите отправиться, — подберём маршрут, сроки и
+            бюджет под вашу группу.
+          </p>
+        </div>
+        <div class="contact">
+          <div class="contact__info">
+            <div class="contact__item">
+              <div class="ico">📞</div>
+              <div>
+                <h4>Телефон</h4>
+                <a href="tel:+79001234567">+7 (900) 123-45-67</a>
+              </div>
+            </div>
+            <div class="contact__item">
+              <div class="ico">✉️</div>
+              <div>
+                <h4>Почта</h4>
+                <a href="mailto:hello@tvink-travel.ru">hello@tvink-travel.ru</a>
+              </div>
+            </div>
+            <div class="contact__item">
+              <div class="ico">✈️</div>
+              <div>
+                <h4>Telegram</h4>
+                <a href="https://t.me/tvink_travel" target="_blank" rel="noopener"
+                  >@tvink_travel</a
+                >
+              </div>
+            </div>
+            <div class="contact__item">
+              <div class="ico">📍</div>
+              <div>
+                <h4>Офис</h4>
+                <p>Москва, ул. Походная, 7, оф. 305</p>
+              </div>
+            </div>
+            <div class="contact__item">
+              <div class="ico">🕘</div>
+              <div>
+                <h4>Часы работы</h4>
+                <p>Пн–Сб, 10:00–20:00 (МСК)</p>
+              </div>
+            </div>
+          </div>
+
+          <form class="form" id="leadForm" novalidate>
+            <h3>Оставить заявку</h3>
+            <p>Перезвоним в течение рабочего дня.</p>
+            <div class="field">
+              <label for="name">Имя</label>
+              <input type="text" id="name" name="name" placeholder="Как к вам обращаться" required />
+            </div>
+            <div class="field">
+              <label for="phone">Телефон или Telegram</label>
+              <input type="text" id="phone" name="phone" placeholder="+7 ... или @ник" required />
+            </div>
+            <div class="field">
+              <label for="message">Куда хотите поехать?</label>
+              <textarea id="message" name="message" placeholder="Например: пеший поход по Алтаю на двоих в августе"></textarea>
+            </div>
+            <button type="submit" class="btn btn--green">Отправить заявку</button>
+            <p class="form__note" id="formNote">
+              Спасибо! Заявка принята — мы свяжемся с вами в ближайшее время.
+            </p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- ФУТЕР -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer__grid">
+          <div>
+            <a href="#top" class="logo">
+              <img src="assets/logo.svg" alt="Логотип TVINK Travel" />
+              <span>TVINK<b>.</b>Travel</span>
+            </a>
+            <p>
+              Авторские нишевые путешествия по России. Составляем маршруты, о
+              которых вы будете рассказывать годами.
+            </p>
+            <div class="socials">
+              <a href="https://t.me/tvink_travel" target="_blank" rel="noopener" aria-label="Telegram">✈️</a>
+              <a href="#" aria-label="ВКонтакте">🅥</a>
+              <a href="#" aria-label="YouTube">▶️</a>
+            </div>
+          </div>
+          <div>
+            <h4>Разделы</h4>
+            <ul>
+              <li><a href="#about">О нас</a></li>
+              <li><a href="#tours">Путешествия</a></li>
+              <li><a href="#destinations">Направления</a></li>
+              <li><a href="equipment.html">Экипировка</a></li>
+              <li><a href="#contacts">Контакты</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4>Контакты</h4>
+            <ul>
+              <li><a href="tel:+79001234567">+7 (900) 123-45-67</a></li>
+              <li><a href="mailto:hello@tvink-travel.ru">hello@tvink-travel.ru</a></li>
+              <li><a href="https://t.me/tvink_travel" target="_blank" rel="noopener">@tvink_travel</a></li>
+              <li>Москва, ул. Походная, 7</li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer__bottom">
+          © <span id="year"></span> TVINK Travel. Все изображения использованы в
+          демонстрационных целях.
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>
